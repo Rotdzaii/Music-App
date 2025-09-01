@@ -1,0 +1,27 @@
+# Build
+/build/
+/app/build/
+
+# Local configuration
+/local.properties
+
+# Gradle
+.gradle/
+/*.iml
+
+# IntelliJ / Android Studio
+/.idea/
+captures/
+.externalNativeBuild/
+
+# Logs
+*.log
+
+# Generated files
+*.apk
+*.ap_
+*.dex
+*.class
+
+# Others
+*.keystore
